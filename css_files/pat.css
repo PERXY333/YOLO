@@ -1,0 +1,103 @@
+/* --- BASE STYLES --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #b7a0c1;
+    color: #000000;
+    text-align: center;
+}
+
+/* --- INITIAL HIDDEN STATE & TRANSITION SETUP (For Fade-In) --- */
+.fade-target {
+    opacity: 0;
+    /* Duration for slower initial fade-in */
+    transition: opacity 2.0s ease-in-out; 
+}
+
+.fade-target.show {
+    opacity: 1;
+}
+
+/* --- LOGO AND TITLE CONTAINERS --- */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    min-height: 100px; 
+}
+
+#title-container {
+    margin-top: 15px; 
+    /* Duration for slower fade-out */
+    transition: opacity 2.0s ease-out; 
+}
+
+/* --- LOGO INTERACTION STYLES --- */
+.main-logo {
+    width: 100px; 
+    height: auto;
+    cursor: pointer;
+    /* Duration for slower scaling */
+    transition: transform 2.0s cubic-bezier(0.68, -0.55, 0.265, 1.55); 
+    z-index: 10;
+}
+
+.main-logo.active {
+    /* Logo scales up 2x */
+    transform: scale(2.0); 
+}
+
+/* --- TITLE INTERACTION STYLES (Fades Out) --- */
+#title-container.active {
+    /* Title fades out completely */
+    opacity: 0; 
+}
+
+h1 {
+    color: #6a0dad;
+    font-size: 2.2em;
+    margin: 0; 
+}
+
+/* --- MENU ITEM STYLING (.item-box) --- */
+.item-box {
+    position: absolute; 
+    width: 150px; 
+    height: 40px; 
+    padding: 5px 10px;
+    background-color: #ff6347; 
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9em;
+    color: white;
+    font-weight: bold;
+    cursor: pointer; 
+    
+    /* Initial state: Hidden at center */
+    opacity: 0; 
+    transform: translate(0, 0); 
+    
+    /* Transition for smooth spawn/fade-in */
+    transition: transform 0.8s ease-out, opacity 0.8s ease-out; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 8; 
+}
+
+.item-box.visible {
+    opacity: 1;
+}

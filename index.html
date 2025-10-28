@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="css_files/style.css"> 
+</head>
+<body class="bg-gray-100">
+
+    <div id="welcome-modal" class="modal-overlay">
+        <div class="modal-content">
+            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+            <h1 class="title">EULA!</h1>
+            <p class="message">The provided Terms of Use and Trust Policy Overview serves a dual 
+                purpose: setting the legal rules for using the service and outlining the company's 
+                security and ethical commitments to the user. Legally, the Terms of Use section
+                establishes that by using the service, the user agrees to the binding contract, 
+                adheres to an Acceptable Use Policy (AUP) prohibiting illegal or harmful content,
+                accepts responsibility for their account, and acknowledges that while they own their
+                content, the company owns the platform's intellectual property; violation of these
+                rules can result in account termination. Ethically, the Trust Policy Overview commits
+                the company to stringent data security practices, including end-to-end and at-rest 
+                encryption, practicing data minimization and not selling personal data, and maintaining
+                transparency regarding policy updates and law enforcement data requests, 
+                ensuring the user knows their privacy and security are paramount.</p>
+            <button id="start-load-btn" class="cta-button">
+                I ACCEPT AND CONTINUE
+            </button>
+        </div>
+    </div>
+
+    <script src="java_files/welcome_script.js"></script>
+</body>
+</html>
